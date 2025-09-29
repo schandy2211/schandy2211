@@ -34,7 +34,7 @@ I build **machine learning models that match quantum chemistry accuracy** — fo
 
 ## 📂 Featured Projects
 
-🔗 [MIM-ML](https://github.com/schandy2211/mim-ml)  
+🔗 [MIM-ML](https://github.com/schandy2211/MIM_ML)  
 📦 Predict NMR shifts of nucleic acids using fragment-based quantum descriptors + random forest; experimental accuracy at GFN2-xTB cost
 
 🔗 [Delta-learning-force](https://github.com/schandy2211/delta-learning-force)  
