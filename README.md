@@ -35,13 +35,16 @@ I build **machine learning models that match quantum chemistry accuracy** — fo
 ## 📂 Featured Projects
 
 🔗 [MIM-ML](https://github.com/schandy2211/MIM_ML)  
-📦 Predict NMR shifts of nucleic acids using fragment-based quantum descriptors + random forest; experimental accuracy at GFN2-xTB cost
+   Predict NMR shifts of nucleic acids using fragment-based quantum descriptors + random forest; experimental accuracy at GFN2-xTB cost
 
 🔗 [Delta-learning-force](https://github.com/schandy2211/delta-learning-force)  
-💡 Learn energy corrections for 2-body water-ion clusters via feedforward NN (in progress)
+   Learn energy corrections for 2-body water-ion clusters via feedforward NN (in progress)
+
+🔗 [SCALE](https://github.com/schandy2211/scale)  
+   AI-assisted agentic molecular optimization workflow integrating chemical reasoning and data-driven scoring functions
 
 🔗 [Or56a Analysis](https://github.com/schandy2211/or56a-analysis)  
-🧠 Mechanistic model of odorant antagonism via AlphaFold + docking + pocket detection
+   Mechanistic model of odorant antagonism via AlphaFold + docking + pocket detection
 
 ---
 
