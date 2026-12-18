@@ -1,6 +1,6 @@
 # 👋 Hi, I’m Sruthy Chandy
 
-🎓 Postdoctoral Scholar @ UC Berkeley & Lawrence Berkeley National Lab with Teresa Head-Gordon  || Ph.D. @ Indiana University Bloomington with Krishnan Raghavachari
+🎓 HFSP Postdoctoral Scholar @ Arizona State University, Biodesign Institute, working on understanding Origins of Life with computational quantum chemistry. Previously worked @ UC Berkeley & Lawrence Berkeley National Lab with Teresa Head-Gordon  || Ph.D. @ Indiana University Bloomington with Krishnan Raghavachari
 🧪 Computational Chemist | ML Scientist | Quantum Modeler  
 📍 Based in Berkeley, CA | Open to Industry Roles (ML × Chemistry × AI4Science)
 
@@ -50,5 +50,5 @@ I build **machine learning models that match quantum chemistry accuracy** — fo
 
 ## 🧾 Reach Me
 
-📧 schandy@berkeley.edu | skchandy@lbl.gov 
+📧 skettid@asu.edu 
 🔗 [LinkedIn](https://www.linkedin.com/in/sruthy-k-chandy/)  
